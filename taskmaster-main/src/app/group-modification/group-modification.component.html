@@ -1,0 +1,18 @@
+<div class="group-modification-container">
+  <h2>Modification de groupe</h2>
+  <h3>Sélectionnez le groupe à modifier :</h3>
+  <div class="groups-list">
+    @for (group of groups; track group.id) {
+      <div class="group-box"  (click)="navigateToGroupModification(group.name)" >
+        <div class="group-header">
+          <span class="group-name">{{ group.name }}</span>
+        </div>
+      </div>
+    } @empty {
+      <p>Aucun Groupe Disponible</p>
+      <button mat-raised-button color="primary" type="button" (click)="router.navigate(['/group-creation'])">Créer un Groupe</button>
+    }
+  </div>
+
+
+</div>

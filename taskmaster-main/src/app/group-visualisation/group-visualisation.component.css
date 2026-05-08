@@ -1,0 +1,129 @@
+.group-view-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  max-width: 90%;
+  margin: auto;
+}
+
+.groups-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+  padding: 20px;
+  max-width: 1000px;
+  align-items: flex-start;  /*  Empêche les boîtes de s'étirer ensemble */
+}
+
+.group-box {
+  transition: max-height 0.3s ease-in-out, padding 0.4s ease-in-out;
+  max-height: 100px;
+  width: 220px;
+  min-height: 100px;
+  border-radius: 15px;
+  background-color: #FFC107;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  padding-top: 10px;
+  overflow: hidden;
+}
+
+/*  Seule la boîte sélectionnée s'agrandit */
+.group-box:not(.expanded) {
+  height: 100px;
+}
+
+.group-box.expanded {
+  max-height: 250px !important;
+  height: auto !important;
+  min-height: 180px;
+  padding-bottom: 15px;
+}
+
+/*  Garde la hauteur du header stable */
+.group-header {
+  width: 90%;
+  height: 60%;
+  background-color: #4C3D40;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+/*  Style pour la flèche de bas en haut */
+.toggle-arrow {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  bottom: 5px;
+  right: 10px;
+  cursor: pointer;
+}
+
+/*  Options "Modifier" et "Supprimer" cachées par défaut */
+.group-options {
+  width: 100%;
+  padding: 10px 0;
+  text-align: left;
+  display: none;
+}
+
+/*  Affiche les options uniquement si la boîte est sélectionnée */
+.expanded .group-options {
+  display: block;
+}
+
+/*  Ajuste l'affichage de la liste déroulante des membres */
+/*  Transition fluide pour la liste des membres */
+.members-dropdown {
+  width: 80%;
+  margin: 10px auto;
+  padding: 5px;
+  overflow: hidden;
+  max-height: 0; /*  Fermé par défaut */
+  opacity: 0;
+  transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+/*  Affiche la liste déroulante uniquement si la boîte est sélectionnée */
+.expanded .members-dropdown {
+
+  max-height: 150px;
+  opacity: 1;
+}
+
+/*  Style des options */
+.option {
+  display: flex;
+  align-items: center;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.option img {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.option:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.option.delete {
+  color: red;
+}

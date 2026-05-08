@@ -1,0 +1,19 @@
+<div class="group-modification-container">
+  <h2>Suppression de Groupe</h2>
+  <h3>Sélectionnez le groupe à supprimer :</h3>
+  <div class="groups-list">
+    @for (group of groups; track group.id) {
+      <div class="group-box"  (click)="confirmAndDeleteGroup(group.name)" >
+        <div class="group-header">
+          <span class="group-name">{{ group.name }}</span>
+        </div>
+      </div>
+    } @empty {
+        <p>Aucun Groupe Disponible</p>
+        <button mat-raised-button color="primary" type="button" (click)="router.navigate(['/group-creation'])">Créer un Groupe</button>
+    }
+  </div>
+
+
+</div>
+

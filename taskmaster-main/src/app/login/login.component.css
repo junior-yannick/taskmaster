@@ -1,0 +1,50 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(#FCFC08, #18FF0C);
+}
+
+.welcome-text {
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.login-card {
+  width: 25rem;
+  padding: 1.875px;
+  background: white;
+  border-radius: 0.625rem;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.full-width {
+  width: 100%;
+}
+
+.login-btn {
+  background-color: black;
+  color: white;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.links {
+  text-align: center;
+  margin-top: 0.625rem;
+}
+
+.forgot-password {
+  color: blue;
+  text-decoration: none;
+}
+
+.create-account-btn {
+  margin-top: 1.25rem;
+  background: black;
+  color: white;
+  width: 12.5rem;
+  border-radius: 1.25rem;
+}

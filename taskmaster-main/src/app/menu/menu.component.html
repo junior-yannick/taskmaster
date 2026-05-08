@@ -1,0 +1,30 @@
+<div class="menu-container" [class.hidden]="!isMenuVisible" >
+  <div class="menu">
+    <h1>Menu</h1>
+    <ul id="menu-list">
+      <li routerLink="/home">
+        <img src="/images/accueil.png" alt="Accueil" class="menu-icon-item">
+        <a routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Accueil</a>
+      </li>
+      @if (!isMember){
+        <li routerLink="/groups">
+          <img src="/images/groupe.png" alt="Gestion De Groupe" class="menu-icon-item">
+          <a routerLinkActive="active">Gestion De Groupe</a>
+        </li>
+        <li routerLink="/tasks">
+          <img src="/images/tache.png" alt="Gestion De Tâches" class="menu-icon-item">
+          <a  routerLinkActive="active">Gestion De Tâches</a>
+        </li>
+      }
+      <li routerLink="/profile" >
+        <img src="/images/profil.png" alt="Profil" class="menu-icon-item">
+        <a routerLinkActive="active">Profil</a>
+      </li>
+      <li (click)="authService.logout()" routerLinkActive="active">
+        <img src="/images/deconnexion.png" alt="Deconnexion" class="menu-icon-item">
+        <a>Deconnexion</a>
+      </li>
+    </ul>
+  </div>
+  <img src="/images/menu.png" alt="Menu" class="menu-icon" (click)="toggleMenu()">
+</div>

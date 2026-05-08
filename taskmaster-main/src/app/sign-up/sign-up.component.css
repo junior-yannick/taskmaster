@@ -1,0 +1,45 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+.container.update-mode {
+  background-color: white;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-text {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.submit-btn {
+  margin-top: 20px;
+}
+.back-button {
+  top: 10px;
+  left: 10px;
+  background-color: #18FF0C;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.back-button mat-icon {
+  color: #FCFC08;
+  font-size: 24px;
+}

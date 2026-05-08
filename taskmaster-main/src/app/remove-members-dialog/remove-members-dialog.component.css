@@ -1,0 +1,75 @@
+.dialog-container {
+  max-width: 500px;
+  min-width: 300px;
+  padding: 20px;
+  background: white;
+  padding-top: 40px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.members-list {
+  max-height: 60vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+  padding-right: 5px;
+}
+
+.member-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+/*Styliser la croix pour la rendre rouge */
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: red;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.close-button:hover {
+  color: darkred;
+}
+
+/*Couleur spéciale pour le bouton de suppression */
+.button-group button {
+  background-color: #d32f2f !important; /*  Rouge foncé pour suppression */
+  color: white;
+  font-weight: bold;
+}
+
+.button-group button:hover {
+  background-color: #b71c1c !important; /*  Rouge encore plus foncé au survol */
+}

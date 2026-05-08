@@ -1,0 +1,75 @@
+.task-checkup-container {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.status-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.status-section {
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.status-section h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.status-section.terminee {
+  background-color: #d4edda;
+}
+
+.status-section.non-effectuee {
+  background-color: #f8d7da;
+}
+
+.status-section.attente {
+  background-color: #fff3cd;
+}
+
+.task-box {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-name {
+  font-weight: bold;
+}
+
+.actions mat-icon {
+  cursor: pointer;
+  margin-left: 10px;
+  transition: transform 0.2s ease;
+}
+
+.actions mat-icon:hover {
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .task-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .actions {
+    margin-top: 0.5rem;
+  }
+}
+

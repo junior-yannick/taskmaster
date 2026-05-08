@@ -1,0 +1,55 @@
+<div class="task-container">
+  <mat-card class="task-card">
+    <h2 class="title">Créer une Tâche</h2>
+    <p class="subtitle">Groupe sélectionné : <strong>Groupe {{ groupId }}</strong></p>
+
+    <form [formGroup]="taskForm" (ngSubmit)="submitTask()">
+
+      <mat-form-field appearance="outline">
+        <mat-label>Nom de la tâche</mat-label>
+        <input matInput type="text" formControlName="name">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Description</mat-label>
+        <textarea matInput formControlName="description"></textarea>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Date d’échéance</mat-label>
+        <input matInput type="date" formControlName="dueDate">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Statut</mat-label>
+        <mat-select formControlName="status">
+          <mat-option value="En attente">En attente</mat-option>
+          <mat-option value="Terminée">Terminée</mat-option>
+          <mat-option value="Non effectuée">Non effectuée</mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <h3>Sélectionner les membres :</h3>
+      <mat-checkbox formControlName="selectAll" (change)="toggleSelectAll($event)">
+        Sélectionner tous les membres
+      </mat-checkbox>
+
+      <div class="members-list">
+        @for(member of members; track member.id){
+          <mat-checkbox [checked]="selectedMembers.includes(member.id)"
+                        (change)="toggleMember(member.id)">
+            {{ member.firstName }} {{ member.lastName }}
+          </mat-checkbox>
+        }
+      </div>
+
+      <div class="button-group">
+        <button mat-flat-button color="primary" type="submit">Confirmer</button>
+        <button mat-flat-button color="warn" type="button" (click)="router.navigate(['/tasks'])">Annuler</button>
+      </div>
+
+    </form>
+  </mat-card>
+</div>
+
+

@@ -1,0 +1,50 @@
+@if(task && taskForm){
+  <div class="task-modification-container">
+    <mat-card class="task-card">
+      <h2 class="title">Modifier la Tâche</h2>
+      <form [formGroup]="taskForm" (ngSubmit)="submitTask()">
+        <p class="subtitle">Groupe sélectionné : <strong>{{ task.groupId }}</strong></p>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Nom de la tâche</mat-label>
+          <input matInput formControlName="name">
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Description</mat-label>
+          <textarea matInput formControlName="description"></textarea>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Date d’échéance</mat-label>
+          <input matInput type="date" formControlName="dueDate">
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Statut</mat-label>
+          <mat-select formControlName="status">
+            <mat-option value="En attente">En attente</mat-option>
+            <mat-option value="Terminée">Terminée</mat-option>
+            <mat-option value="Non effectuée">Non effectuée</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <h3>Membres assignés :</h3>
+        <mat-selection-list formControlName="assignedMembers">
+          @for(member of members; track member.id){
+            <mat-list-option [value]="member.id"
+                             [selected]="task?.assignedMembers?.includes(member.id)">
+              {{ member.firstName }} {{ member.lastName }}
+            </mat-list-option>
+          }
+        </mat-selection-list>
+
+        <div class="button-group">
+          <button mat-raised-button color="primary" type="submit">Modifier</button>
+          <button mat-raised-button color="warn" type="button" (click)="router.navigate(['/tasks-list'])">Annuler</button>
+        </div>
+      </form>
+    </mat-card>
+  </div>
+
+}

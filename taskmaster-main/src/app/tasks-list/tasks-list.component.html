@@ -1,0 +1,50 @@
+<div class="tasks-container">
+  <mat-card class="tasks-card">
+    <h2 class="title">Liste des Tâches</h2>
+    <div class="task-grid">
+      @for(task of filteredTasks; track task.id){
+        @if(getGroupName(task.groupId) != 'Groupe inconnu'){
+          <div class="task-item">
+            <div class="task-details" (click)="goToTaskModification(task.id)">
+              <h3 >{{ task.name }}</h3>
+              <span class="task-status-icon">
+                @if(task.status === 'En attente'){
+                  <mat-icon color="accent">access_time</mat-icon>
+                } @else if (task.status === 'Terminée'){
+                  <mat-icon color="primary">check_circle</mat-icon>
+                } @else{
+                  <mat-icon color="warn">cancel</mat-icon>
+                }
+              </span>
+              <p>{{ task.description }}</p>
+              <p><strong>Échéance:</strong> {{ task.dueDate || 'Non spécifiée' }}</p>
+              <p><strong>Statut:</strong> {{ task.status || 'Non défini' }}</p>
+              <p class="task-group"><strong>Groupe:</strong> {{ getGroupName(task.groupId) }}</p>
+              <p class="task-members"><strong>Membres:</strong> {{ getMemberNames(task.assignedMembers) }}</p>
+              @if(task.admin && this.authService.getCurrentUser()?.role === 'Membre'){
+                <p>
+                  <strong>Admin Créateur:</strong> {{ getAdminName(task.admin) }}
+                </p>
+              }
+            </div>
+            <button mat-icon-button color="warn" (click)="goToTaskModification(task.id)">
+              <mat-icon>edit</mat-icon>
+            </button>
+            @if(task.admin && this.authService.getCurrentUser()?.role === 'Admin'){
+              <button mat-icon-button color="warn" (click)=" confirmDeleteTask(task.id)">
+                <mat-icon>delete</mat-icon>
+              </button>
+            }
+          </div>
+        }
+      } @empty{
+        @if(this.authService.getCurrentUser()?.role == 'Membre'){
+          <p>Aucune Tâche Disponible</p>
+        } @else{
+          <p>Aucune Tâche Disponible</p>
+          <button mat-raised-button color="primary" type="button" (click)="router.navigate(['/task-group-selection'])">Créer une Tâche</button>
+        }
+      }
+    </div>
+  </mat-card>
+</div>

@@ -1,0 +1,55 @@
+<div class="group-view-container">
+  <h2>Mes Groupes</h2>
+
+  <div class="groups-list">
+    @for (group of filteredGroups; track group.name) {
+      <div class="group-box" [class.expanded]="expandedGroups[group.name]">
+        <div class="group-header">
+          <span class="group-name">{{ group.name }}</span>
+        </div>
+
+        <img
+          class="toggle-arrow"
+          [src]="expandedGroups[group.name] ? '/images/flechehaut.png' : '/images/flechebas.png'"
+          alt="Toggle Options"
+          (click)="toggleGroupOptions(group.name)"
+        >
+
+        @if (expandedGroups[group.name]) {
+          <mat-form-field appearance="outline" class="members-dropdown">
+            <mat-label>Membres</mat-label>
+            <mat-select>
+              @for (member of getMembersForGroup(group.members); track member.id) {
+                <mat-option [value]="member.id">
+                  {{ member.firstName }} {{ member.lastName }}
+                  <button mat-button (click)="sendEmail(member.email)">Envoyer un e-mail</button>
+                </mat-option>
+              }
+            </mat-select>
+          </mat-form-field>
+
+          @if (this.authService.getCurrentUser()?.role === 'Admin'){
+            <div class="group-options">
+              <div class="option" (click)="navigateToGroupModification(group.name)">
+                <img src="/images/editicon.png" alt="Modifier">
+                <span>Modifier</span>
+              </div>
+              <div class="option delete" (click)="deleteGroup(group.name)">
+                <img src="/images/deleterouge.png" alt="Supprimer">
+                <span>Supprimer</span>
+              </div>
+            </div>
+          }
+        }
+      </div>
+    } @empty{
+        @if(this.authService.getCurrentUser()?.role == 'Membre'){
+          <p>Aucun Groupe Disponible</p>
+        } @else{
+          <p>Aucun Groupe Disponible</p>
+          <button mat-raised-button color="primary" type="button" (click)="router.navigate(['/group-creation'])">Créer un Groupe</button>
+        }
+
+    }
+  </div>
+</div>

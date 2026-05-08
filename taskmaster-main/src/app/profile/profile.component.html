@@ -1,0 +1,49 @@
+<div class="profile-container">
+  <mat-card class="profile-card">
+    <mat-card-header>
+      <mat-card-title>Mon Profil</mat-card-title>
+    </mat-card-header>
+    <mat-card-content class="profile-content">
+      <div>
+        <mat-form-field appearance="outline" class="profile-input">
+          <mat-label>Nom</mat-label>
+          <input matInput [value]="user?.firstName" disabled>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="profile-input">
+          <mat-label>Prénom</mat-label>
+          <input matInput [value]="user?.lastName" disabled>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="profile-input">
+          <mat-label>Email</mat-label>
+          <input matInput [value]="user?.email" disabled>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="profile-input">
+          <mat-label>Téléphone</mat-label>
+          <input matInput [value]="user?.telephone" disabled>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="profile-input">
+          <mat-label>Adresse</mat-label>
+          <input matInput [value]="user?.address" disabled>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="profile-input">
+          <mat-label>Rôle</mat-label>
+          <input matInput [value]="user?.role" disabled>
+        </mat-form-field>
+
+        <div class="button-group">
+          <button mat-raised-button color="primary" (click)="onEdit()">Modifier le compte</button>
+          <button mat-raised-button color="warn" (click)="onDelete()">Supprimer le compte</button>
+          <button mat-raised-button color="accent" (click)="onLogout()">Se déconnecter</button>
+        </div>
+      </div>
+      <ng-template #noUser>
+        <p>Utilisateur non trouvé.</p>
+      </ng-template>
+    </mat-card-content>
+  </mat-card>
+</div>

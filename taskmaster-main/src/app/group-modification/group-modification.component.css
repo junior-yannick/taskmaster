@@ -1,0 +1,48 @@
+.group-modification-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px; /* Ajoute un espace autour pour éviter que ça touche les bords */
+  max-width: 90%; /*  Empêche les boîtes de s’étendre trop */
+  margin: auto; /*  Centre l'ensemble */
+}
+
+.groups-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+  padding: 20px; /*  Ajoute un padding pour éviter que ça colle les bords */
+  max-width: 1000px; /* Fixe une largeur max pour éviter l'écrasement */
+}
+
+.group-box {
+  width: 220px;
+  height: 100px;
+  border-radius: 25px;
+  background-color: #FFC107; /* Jaune */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.group-header {
+  width: 90%;
+  height: 60%;
+  background-color: #4C3D40; /* Gris */
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+}
+
+.group-box:hover {
+  transform: scale(1.1);
+}

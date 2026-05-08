@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Développer la page d'accueil",
+    "description": "Créer la page principale du site web.",
+    "dueDate": "2025-03-15",
+    "status": "En attente",
+    "groupId": 1,
+    "assignedMembers": [4, 5],
+    "admin": 1
+  },
+  {
+    "id": 2,
+    "name": "Analyse des données clients",
+    "description": "Analyser les tendances des ventes et comportements clients.",
+    "dueDate": "2025-03-20",
+    "status": "Terminée",
+    "groupId": 2,
+    "assignedMembers": [6, 7],
+    "admin": 2
+  },
+  {
+    "id": 3,
+    "name": "Corriger les bugs du projet",
+    "description": "Réviser et corriger les erreurs de code signalées.",
+    "dueDate": "2025-03-18",
+    "status": "Non effectuée",
+    "groupId": 3,
+    "assignedMembers": [4, 6, 5],
+    "admin": 3
+  },
+  {
+    "id": 4,
+    "name": "Créer un modèle mathématique",
+    "description": "Développer une équation de prédiction pour le projet de recherche.",
+    "dueDate": "2025-04-01",
+    "status": "En attente",
+    "groupId": 4,
+    "assignedMembers": [7, 4],
+    "admin": 2
+  },
+  {
+    "id": 5,
+    "name": "Optimiser l'interface utilisateur",
+    "description": "Améliorer l'expérience utilisateur sur l'application mobile.",
+    "dueDate": "2025-03-25",
+    "status": "En cours",
+    "groupId": 1,
+    "assignedMembers": [4, 5],
+    "admin": 1
+  }
+]

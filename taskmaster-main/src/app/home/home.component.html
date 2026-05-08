@@ -1,0 +1,19 @@
+<div class="accueil-container">
+  <!-- Section de bienvenue -->
+  <div class="welcome-section">
+    <h1>Bienvenue sur Task Master</h1>
+    <p class="intro-text">Task Master vous aide à mieux organiser vos tâches et vos groupes pour une gestion efficace de votre quotidien. Créez des groupes, assignez des tâches et suivez vos progrès avec facilité !</p>
+  </div>
+
+  <!-- Section des icônes de navigation -->
+  <div class="icons-section">
+    <div class="icon-card" (click)="navigateToGroups()">
+      <mat-icon class="icon">group</mat-icon>
+      <h3>Mes Groupes</h3>
+    </div>
+    <div class="icon-card" (click)="navigateToTasks()">
+      <mat-icon class="icon">check_circle</mat-icon>
+      <h3>Mes Tâches</h3>
+    </div>
+  </div>
+</div>

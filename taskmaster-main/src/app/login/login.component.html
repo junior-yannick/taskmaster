@@ -1,0 +1,35 @@
+<div class="container">
+  <div class="welcome-text">
+    <h1>Bienvenue sur TaskMaster</h1>
+    <h2>Connectez-vous pour commencer à organiser vos tâches !</h2>
+  </div>
+
+  <mat-card class="login-card">
+    <form [formGroup]="loginForm" (ngSubmit)="soumettre()" class="form">
+      <mat-card-content>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Email</mat-label>
+          <input matInput type="email" placeholder="Example: macroysimen@gmail.com" formControlName="email" required>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Mot de passe</mat-label>
+          <input matInput [type]="hidePassword ? 'password' : 'text'" formControlName="password" required>
+          <button mat-icon-button matSuffix (click)="togglePasswordVisibility()" type="button">
+            <mat-icon>{{ hidePassword ? 'visibility_off' : 'visibility' }}</mat-icon>
+          </button>
+        </mat-form-field>
+
+        <button mat-flat-button class="full-width login-btn">Commencer à organiser</button>
+
+        <div class="links">
+          <a href="#" class="forgot-password" routerLink="/reset-password">Mot de passe oublié?</a>
+        </div>
+
+      </mat-card-content>
+    </form>
+  </mat-card>
+
+  <button mat-flat-button class="create-account-btn" routerLink="/sign-up">Créer un compte</button>
+</div>

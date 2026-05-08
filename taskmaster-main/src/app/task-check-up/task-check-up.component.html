@@ -1,0 +1,42 @@
+<div class="task-checkup-container">
+  <div class="status-wrapper">
+    <div class="status-section terminee">
+      <h2>Tâches Terminées</h2>
+      @for (task of terminees; track task.id) {
+        <div class="task-box">
+          <span class="task-name">{{ task.name }}</span>
+          <span class="actions">
+            <mat-icon (click)="modifier(task)">edit</mat-icon>
+            <mat-icon (click)="supprimer(task.id)">delete</mat-icon>
+          </span>
+        </div>
+      }
+    </div>
+
+    <div class="status-section non-effectuee">
+      <h2>Tâches Non Effectuées</h2>
+      @for (task of nonEffectuees; track task.id) {
+        <div class="task-box">
+          <span class="task-name">{{ task.name }}</span>
+          <span class="actions">
+            <mat-icon (click)="modifier(task)">edit</mat-icon>
+            <mat-icon (click)="supprimer(task.id)">delete</mat-icon>
+          </span>
+        </div>
+      }
+    </div>
+
+    <div class="status-section attente">
+      <h2>Tâches En Attente</h2>
+      @for (task of enAttente; track task.id) {
+        <div class="task-box">
+          <span class="task-name">{{ task.name }}</span>
+          <span class="actions">
+            <mat-icon (click)="modifier(task)">edit</mat-icon>
+            <mat-icon (click)="supprimer(task.id)">delete</mat-icon>
+          </span>
+        </div>
+      }
+    </div>
+  </div>
+</div>

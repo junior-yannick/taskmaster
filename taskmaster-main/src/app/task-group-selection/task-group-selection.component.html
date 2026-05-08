@@ -1,0 +1,19 @@
+
+<div class="task-selection-container">
+  <mat-card class="task-selection-card">
+    <h2 class="title">Créer une Tâche</h2>
+    <p class="subtitle">Veuillez sélectionner un groupe :</p>
+
+    <mat-radio-group class="group-list">
+      @for(group of groups; track group.id){
+        <mat-radio-button [value]="group.id" name="group" (change)="selectedGroup = group.id">
+          {{ group.name }}
+        </mat-radio-button>
+      }
+    </mat-radio-group>
+
+    <div class="button-group">
+      <button mat-flat-button color="primary" (click)="continue()">Continuer</button>
+    </div>
+  </mat-card>
+</div>

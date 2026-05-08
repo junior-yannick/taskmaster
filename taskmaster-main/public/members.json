@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "firstName": "Keila",
+    "lastName": "Roy",
+    "email": "keilaroy26@gmail.com",
+    "telephone": "819-701-8694",
+    "address": "3400 Boul. Laviolette, Trois-Rivieres, QC",
+    "password":"iloveMATHS",
+    "role": "Admin"
+
+  },
+  {
+    "id": 2,
+    "firstName": "Mac Roy",
+    "lastName": "Simen",
+    "email": "macroysimen@gmail.com",
+    "telephone": "819-448-6482",
+    "address": "8500 Damas, Yaounde, Centre",
+    "password":"WhatIs5!",
+    "role": "Admin"
+  },
+  {
+    "id": 3,
+    "firstName": "Coco",
+    "lastName": "Lyblassa",
+    "email": "coco@gmail.com",
+    "telephone": "514-777-5678",
+    "address": "3000 Boul. Saint-Laurent, Montréal, QC",
+    "password": "coco",
+    "role": "Admin"
+  },
+  {
+    "id": 4,
+    "firstName": "Camille",
+    "lastName": "Lavoie",
+    "email": "camille.lavoie@gmail.com",
+    "telephone": "514-777-5678",
+    "address": "3000 Boul. Saint-Laurent, Montréal, QC",
+    "password": "cal",
+    "role": "Membre"
+  },
+  {
+    "id": 5,
+    "firstName": "Mathis",
+    "lastName": "Gagnon",
+    "email": "mathis@gmail.com",
+    "telephone": "581-432-7890",
+    "address": "85 Av. des Pins, Québec, QC",
+    "password": "123",
+    "role": "Membre"
+  },
+  {
+    "id": 6,
+    "firstName": "Yannick",
+    "lastName": "Choundong",
+    "email": "yannick.choundong@gmail.com",
+    "telephone": "581-245-1789",
+    "address": "4300 Avenue Gilles Boulet, Trois-Rivieres, QC",
+    "password": "yan",
+    "role": "Membre"
+  },
+  {
+    "id": 7,
+    "firstName": "Astrid",
+    "lastName": "Tchantchou",
+    "email": "astrid.tchantchou@gmail.com",
+    "telephone": "819-224-6754",
+    "address": "710 Rue du Pere Marquette, Trois-Rivieres, QC",
+    "password": "acetrend",
+    "role": "Membre"
+  }
+]
+
+

@@ -1,0 +1,17 @@
+<div class="modification-menu-container">
+  <mat-card class="modification-menu-card">
+    <h2 class="title">Modification de {{ groupName }}</h2>
+    <p class="subtitle">Sélectionnez une option :</p>
+
+    <!--Liste des options avec mat-radio-group -->
+    <mat-radio-group [(ngModel)]="selectedOption" class="option-list">
+      <mat-radio-button value="modify-name">Modifier le nom</mat-radio-button>
+      <mat-radio-button value="add-members">Ajouter des membres</mat-radio-button>
+      <mat-radio-button value="remove-members">Supprimer des membres</mat-radio-button>
+    </mat-radio-group>
+
+    <div class="button-group">
+      <button mat-flat-button color="primary" (click)="navigateToSelectedOption()">Continuer</button>
+    </div>
+  </mat-card>
+</div>

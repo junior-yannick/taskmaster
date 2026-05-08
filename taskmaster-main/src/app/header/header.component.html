@@ -1,0 +1,14 @@
+<div class="header">
+  <img src="/images/logo.png" alt="logo-taskMaster" class="logo">
+  <h1>TASK MASTER</h1>
+  <app-search-bar></app-search-bar>
+
+  <!-- Section Profil Utilisateur -->
+  <div class="user-info" routerLink="/profile" routerLinkActive="active">
+    <mat-icon class="profile-icon">account_circle</mat-icon>
+    <div class="user-details">
+      <span class="user-name">{{ currentUser?.firstName }} {{ currentUser?.lastName }}</span>
+      <span class="user-role">{{ currentUser?.role }}</span>
+    </div>
+  </div>
+</div>

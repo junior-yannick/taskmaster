@@ -1,0 +1,36 @@
+<div class="group-creation-container">
+  <h2>Création de groupe</h2>
+
+  <!-- Champ pour entrer le nom du groupe -->
+  <mat-form-field appearance="outline">
+    <mat-label>Nom du groupe</mat-label>
+    <input matInput [(ngModel)]="groupName">
+  </mat-form-field>
+
+  <!-- Barre de recherche et titre alignés -->
+  <div class="search-container">
+    <h3>Sélectionnez les membres :</h3>
+    <div class="search-wrapper">
+      <input type="text" class="custom-search" placeholder="Rechercher"  [(ngModel)]="searchTerm" (input)="filterMembers()">
+      <mat-icon class="search-icon">search</mat-icon> <!-- Icône Angular Material -->
+    </div>
+  </div>
+
+
+  <!-- Liste des membres filtrée en fonction de la recherche -->
+  <div class="members-list">
+    @for (member of filteredMembers; track member.id) {
+      <mat-checkbox [(ngModel)]="member.selected">
+        <img src="/images/personne.png" alt="Membre" class="member-icon">
+        <span>{{ member.firstName }} {{ member.lastName }}</span>
+      </mat-checkbox>
+    }
+  </div>
+
+  <!-- Bouton de validation -->
+  <button mat-raised-button color="accent" class="create-button"  (click)="createGroup()">
+    Créer le groupe
+  </button>
+</div>
+
+

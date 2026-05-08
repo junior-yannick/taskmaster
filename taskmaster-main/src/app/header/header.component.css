@@ -1,0 +1,61 @@
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.3rem;
+  background: #3A3839;
+  width: 100%;    /*Assure que le header prend toute la largeur*/
+}
+
+h1 {
+  font-size: 36px;
+  color: #FCFC08;
+  text-align: center;
+}
+
+.logo {
+  width: 10%;
+  height: 10%;
+}
+.user-info {
+  display: flex;
+  align-items: center;
+  color: white;
+  margin-right: 10px
+}
+
+.profile-icon {
+  font-size: 25px;
+  margin-right: 10px;
+  padding: 5px
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-right: 5px;
+  margin-right: 10px;
+}
+
+.user-name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.user-role {
+  font-size: 14px;
+  color: #FCFC08;  /* Optionnel: Utilisez une couleur différente pour le rôle */
+}
+
+.user-info:hover{
+  cursor: pointer;
+}
+
+
+
+
+
+
+

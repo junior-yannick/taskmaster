@@ -1,0 +1,11 @@
+<div class="search-container">
+  <!--Champ de recherche bien aligné -->
+  <mat-form-field appearance="outline" class="search-field">
+    <input matInput [(ngModel)]="searchTerm" placeholder="Rechercher un groupe ou une tâche" (keyup.enter)="search()" >
+  </mat-form-field>
+
+  <!--Bouton avec icône de recherche bien aligné -->
+  <button mat-icon-button class="search-button" (click)="search()">
+    <mat-icon>search</mat-icon>
+  </button>
+</div>

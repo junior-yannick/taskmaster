@@ -1,0 +1,17 @@
+<mat-dialog-content class="dialog-container">
+  <div class="dialog-header">
+    <h2>Modifier le nom du groupe</h2>
+    <button mat-icon-button (click)="close()" class="close-button">
+      <mat-icon>close</mat-icon>
+    </button>
+  </div>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Nouveau nom</mat-label>
+    <input matInput [(ngModel)]="newName">
+  </mat-form-field>
+
+  <div class="dialog-actions">
+    <button mat-flat-button color="primary" (click)="validate()">Valider</button>
+  </div>
+</mat-dialog-content>

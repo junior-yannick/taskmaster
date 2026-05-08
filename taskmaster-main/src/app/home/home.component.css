@@ -1,0 +1,43 @@
+.accueil-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.welcome-section {
+  margin-bottom: 30px;
+}
+
+.intro-text {
+  font-size: 18px;
+  color: #555;
+}
+
+.icons-section {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.icon-card {
+  background-color: #f4f4f4;
+  padding: 60px;
+  border-radius: 10px;
+  text-align: center;
+  width: 150px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.icon-card:hover {
+  transform: scale(1.1);
+}
+
+.icon {
+  font-size: 20px;
+  color: #4caf50;
+}
+
+h3 {
+  font-size: 16px;
+  margin-top: 10px;
+}

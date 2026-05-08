@@ -1,0 +1,152 @@
+.group-creation-container {
+  max-width: 600px;
+  margin: 5rem auto; /* Centre le formulaire */
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Ajoute de l’espace entre les éléments */
+}
+
+/* Alignement des membres */
+.members-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Taille et espacement des pictogrammes */
+.member-icon {
+  width: 40px;
+  height: 40px;
+  margin-right: 8px;
+}
+
+/* Style du champ de saisie */
+mat-form-field {
+  width: 100%;
+}
+
+.create-button {
+  background-color: #75FB4C !important;
+  color: black !important;
+}
+
+
+
+
+/* Champ de recherche à droite du titre */
+.search-field {
+  width: 180px;
+  min-width: 150px;
+  height: 10px !important;
+  font-size: 14px;
+}
+.search-icon {
+  font-size: 18px;
+  color: gray;
+  margin-left: 5px;
+}
+
+/* Style du champ de saisie */
+mat-form-field {
+  width: 100%;
+}
+
+mat-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+.search-container mat-form-field {
+  height: 1px ;
+}
+
+.member-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+
+mat-icon {
+  cursor: pointer;
+  color: gray;
+  transition: color 0.3s;
+}
+
+mat-icon:hover {
+  color: black;
+}
+
+.search-container mat-form-field {
+  height: 32px;
+}
+
+.search-container input {
+  padding: 4px 10px;
+  line-height: 1.2;
+}
+
+/* Conteneur de la recherche */
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Conteneur du champ + icône */
+.search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Champ de recherche personnalisé */
+.custom-search {
+  width: 200px;
+  height: 30px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  padding: 4px 35px 4px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+/* Effet focus */
+.custom-search:focus {
+  border-color: #75FB4C;
+}
+
+/* Icône de recherche Angular Material */
+.search-icon {
+  position: absolute;
+  right: 10px;
+  font-size: 20px;
+  color: gray;
+  cursor: pointer;
+}
+
+/* Style du placeholder comme Angular Material */
+.custom-search::placeholder {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Réduction de l’opacité du placeholder lorsqu'on tape */
+.custom-search:focus::placeholder {
+  opacity: 0.5;
+}
+
+

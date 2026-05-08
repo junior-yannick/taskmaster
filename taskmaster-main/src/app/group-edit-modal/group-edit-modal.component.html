@@ -1,0 +1,36 @@
+<div class="modal-overlay">
+  <div class="modal-content">
+    <button class="close-button" (click)="close.emit()">×</button> <!--  Bouton de fermeture -->
+
+    <h2>Modification du groupe</h2>
+    <h3>{{ group.name }}</h3>
+
+    <!-- Changer le nom du groupe -->
+    <mat-form-field appearance="outline">
+      <mat-label>Changer de nom</mat-label>
+      <input matInput [(ngModel)]="newName">
+    </mat-form-field>
+
+    <!--  Ajouter des membres -->
+    <h3>Ajouter des membres :</h3>
+    @for (member of membersToAdd; track member.id) {
+      <mat-checkbox [(ngModel)]="member.selected">
+        <span>{{ member.firstName }} {{ member.lastName }}</span>
+      </mat-checkbox>
+    }
+
+    <!--  Supprimer des membres -->
+    <h3>Supprimer des membres :</h3>
+    <mat-select multiple [(ngModel)]="membersToRemove">
+      @for (memberId of group.members; track memberId) {
+        <mat-option [value]="memberId">
+          <span>{{ getMemberById(memberId)?.firstName }} {{ getMemberById(memberId)?.lastName }}</span>
+        </mat-option>
+      }
+    </mat-select>
+
+    <!--  Bouton appliquer -->
+    <button mat-raised-button color="primary" (click)="applyChanges()">Appliquer</button>
+  </div>
+</div>
+
